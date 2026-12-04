@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-03T08:05:44.429282",
+  "updated_at": "2026-12-04T15:16:04.204358",
   "postcode": "78880",
   "quality": "kesalaatu",
-  "current_price": 1.971,
+  "current_price": 1.931,
   "cheapest_supplier": "SEO",
   "min_90d": 1.926,
-  "avg_30d": 1.956,
-  "brent_usd": 92.2,
-  "brent_trend_pct": -3.28,
+  "avg_30d": 1.954,
+  "brent_usd": 88.01,
+  "brent_trend_pct": -5.3,
   "signal": "ODOTA",
-  "reason": "Edullisin SEO (1.971 €/l), 30 pv ka. 1.956 €/l.",
+  "reason": "Edullisin SEO (1.931 €/l), 30 pv ka. 1.954 €/l.",
   "suppliers": [
     {
       "id": "seo",
       "name": "SEO",
-      "price": 1.971,
+      "price": 1.931,
       "url": "https://www.seo.fi/polttooljy",
       "is_estimate": true
     },
     {
       "id": "osuuskauppa",
       "name": "Alueen Osuuskauppa / Paikallinen",
-      "price": 1.976,
+      "price": 1.936,
       "url": "https://www.s-kaupat.fi",
       "is_estimate": true
     },
     {
       "id": "st1",
       "name": "St1",
-      "price": 1.981,
+      "price": 1.941,
       "url": "https://www.st1.fi/lammitysoljy",
       "is_estimate": true
     },
     {
       "id": "neste",
       "name": "Neste",
-      "price": 1.991,
+      "price": 1.951,
       "url": "https://www.neste.fi/lammitysoljy",
       "is_estimate": true
     }
@@ -124,6 +124,13 @@
       "cheapest_supplier": "SEO",
       "brent": 92.2,
       "brent_trend_pct": -3.28
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1.931,
+      "cheapest_supplier": "SEO",
+      "brent": 88.01,
+      "brent_trend_pct": -5.3
     }
   ]
 }
