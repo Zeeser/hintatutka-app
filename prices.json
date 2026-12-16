@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-16T02:34:38.949409",
+  "updated_at": "2026-12-16T17:30:12.341598",
   "postcode": "78880",
   "quality": "kesalaatu",
-  "current_price": 1.874,
+  "current_price": 1.898,
   "cheapest_supplier": "SEO",
-  "min_90d": 1.874,
-  "avg_30d": 1.94,
-  "brent_usd": 81.99,
-  "brent_trend_pct": -3.29,
-  "signal": "OSTA NYT",
-  "reason": "Halvin (SEO: 1.874 €/l) on tavoitetasolla tai 90 pv pohjalla!",
+  "min_90d": 1.881,
+  "avg_30d": 1.941,
+  "brent_usd": 84.51,
+  "brent_trend_pct": 1.61,
+  "signal": "ODOTA",
+  "reason": "Edullisin SEO (1.898 €/l), 30 pv ka. 1.941 €/l.",
   "suppliers": [
     {
       "id": "seo",
       "name": "SEO",
-      "price": 1.874,
+      "price": 1.898,
       "url": "https://www.seo.fi/polttooljy",
       "is_estimate": true
     },
     {
       "id": "osuuskauppa",
       "name": "Alueen Osuuskauppa / Paikallinen",
-      "price": 1.879,
+      "price": 1.903,
       "url": "https://www.s-kaupat.fi",
       "is_estimate": true
     },
     {
       "id": "st1",
       "name": "St1",
-      "price": 1.884,
+      "price": 1.908,
       "url": "https://www.st1.fi/lammitysoljy",
       "is_estimate": true
     },
     {
       "id": "neste",
       "name": "Neste",
-      "price": 1.894,
+      "price": 1.918,
       "url": "https://www.neste.fi/lammitysoljy",
       "is_estimate": true
     }
@@ -204,10 +204,10 @@
     },
     {
       "date": "2026-12-16",
-      "price": 1.874,
+      "price": 1.898,
       "cheapest_supplier": "SEO",
-      "brent": 81.99,
-      "brent_trend_pct": -3.29
+      "brent": 84.51,
+      "brent_trend_pct": 1.61
     }
   ]
 }
