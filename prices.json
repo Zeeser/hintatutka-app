@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-25T14:13:07.525833",
+  "updated_at": "2026-12-26T13:37:49.664700",
   "postcode": "78880",
   "quality": "kesalaatu",
   "current_price": 1.958,
   "cheapest_supplier": "SEO",
   "min_90d": 1.881,
-  "avg_30d": 1.939,
+  "avg_30d": 1.94,
   "brent_usd": 90.8,
   "brent_trend_pct": 0.17,
   "signal": "ODOTA",
-  "reason": "Edullisin SEO (1.958 €/l), 30 pv ka. 1.939 €/l.",
+  "reason": "Edullisin SEO (1.958 €/l), 30 pv ka. 1.940 €/l.",
   "suppliers": [
     {
       "id": "seo",
@@ -267,6 +267,13 @@
     },
     {
       "date": "2026-12-25",
+      "price": 1.958,
+      "cheapest_supplier": "SEO",
+      "brent": 90.8,
+      "brent_trend_pct": 0.17
+    },
+    {
+      "date": "2026-12-26",
       "price": 1.958,
       "cheapest_supplier": "SEO",
       "brent": 90.8,
