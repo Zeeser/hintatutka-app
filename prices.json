@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T14:50:11.512537",
+  "updated_at": "2027-01-01T15:16:56.710498",
   "postcode": "78880",
   "quality": "kesalaatu",
   "current_price": 1.793,
   "cheapest_supplier": "SEO",
   "min_90d": 1.793,
-  "avg_30d": 1.929,
+  "avg_30d": 1.924,
   "brent_usd": 73.5,
   "brent_trend_pct": 0.0,
   "signal": "OSTA NYT",
@@ -309,6 +309,13 @@
     },
     {
       "date": "2026-12-31",
+      "price": 1.793,
+      "cheapest_supplier": "SEO",
+      "brent": 73.5,
+      "brent_trend_pct": 0.0
+    },
+    {
+      "date": "2027-01-01",
       "price": 1.793,
       "cheapest_supplier": "SEO",
       "brent": 73.5,
